@@ -1,5 +1,6 @@
 from cadastro import cadastrar_aluno
 from consulta import listar_alunos, consultar_aluno
+from remocao import remover_aluno
 
 def exibir_menu():
     print("\n===== SISTEMA DE CADASTRO =====")
@@ -27,7 +28,7 @@ def main():
             consultar_aluno(alunos)
 
         elif opcao == "4":
-            print("Remover aluno")
+            remover_aluno(alunos)
 
         elif opcao == "5":
             print("Encerrando o sistema...")
