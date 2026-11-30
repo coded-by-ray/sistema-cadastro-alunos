@@ -1,3 +1,5 @@
+from cadastro import cadastrar_aluno
+
 def exibir_menu():
     print("\n===== SISTEMA DE CADASTRO =====")
     print("1 - Cadastrar aluno")
@@ -15,7 +17,7 @@ def main():
         opcao = input("Escolha uma opção: ")
 
         if opcao == "1":
-            print("Cadastrar aluno")
+            cadastrar_aluno(alunos)
 
         elif opcao == "2":
             print("Listar alunos")
