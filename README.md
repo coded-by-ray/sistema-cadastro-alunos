@@ -1,4 +1,4 @@
-# 🎓 Sistema de Cadastro de Alunos
+# Sistema de Cadastro de Alunos
 
 ## Sobre o projeto
 
